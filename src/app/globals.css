@@ -24,3 +24,18 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+@keyframes chevronPulse {
+  0%, 100% {
+    opacity: 0.2;
+    transform: translateY(-4px);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(6px);
+  }
+}
+
+.animate-chevron {
+  animation: chevronPulse 1.8s ease-in-out infinite;
+}
